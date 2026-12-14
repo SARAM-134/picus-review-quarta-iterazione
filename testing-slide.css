@@ -1,0 +1,47 @@
+/* Slide 5: prove e prestazioni, su sfondo continuo. */
+.stage:has(.slide:nth-of-type(5).testing-slide.active) { background:radial-gradient(ellipse 52% 55% at 82% 25%,#e9dff8 0%,transparent 75%),radial-gradient(ellipse 48% 55% at 15% 85%,#f0eafa 0%,transparent 75%),#fcfbff; }
+.testing-slide::after { content:none!important; }
+.testing-story { display:grid; grid-template-columns:1fr 1.15fr 1fr; gap:clamp(22px,3vw,48px); align-items:center; margin-top:clamp(8px,2vh,20px); }
+.testing-item { display:flex; gap:14px; align-items:flex-start; min-width:0; animation:testing-enter .65s ease both; animation-delay:calc(.12s + var(--i)*.16s); }
+.testing-mark { flex:0 0 42px; width:42px;height:42px;display:grid;place-items:center;border-radius:48% 52% 62% 38%;background:#e8ddf8;color:#7042c4;font-size:12px;font-weight:800; }
+.testing-item h2 { margin:2px 0 10px;color:#2d1b4e;font-size:clamp(19px,1.8vw,25px);line-height:1.15;letter-spacing:-.03em; }
+.testing-item p { margin:0 0 11px;color:#5f526f;font-size:clamp(14px,1.1vw,16px);line-height:1.5; }
+.testing-item span { color:#7851bd;font-size:10px;font-weight:800;letter-spacing:.1em; }
+.testing-focus strong { display:block;color:#7042c4;font-size:clamp(48px,5vw,75px);letter-spacing:-.06em;line-height:1;margin:7px 0; }
+.testing-focus strong small { font-size:.42em;letter-spacing:0; }
+.testing-note { margin:clamp(20px,4vh,40px) 0 0;color:#78698d;font-size:12px; }
+@keyframes testing-enter { from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none} }
+@media (max-width:750px){.testing-story{grid-template-columns:1fr;gap:15px}.testing-item{align-items:center}.testing-focus strong{font-size:42px}.testing-note{margin-top:15px} }
+@media (max-height:680px) and (min-width:751px){.testing-focus strong{font-size:50px}.testing-note{margin-top:15px} }
+@media (prefers-reduced-motion:reduce){.testing-item{animation:none!important} }
+
+/* Risultato: valore allineato e alone animato, senza grafici fittizi. */
+.testing-focus .performance-value { position:relative; isolation:isolate; display:inline-flex; align-items:baseline; gap:.12em; font-size:clamp(39px,3.8vw,56px); line-height:1.15; margin:4px 0 8px; white-space:nowrap; }
+.testing-focus .performance-value::before { content:''; position:absolute; z-index:-1; pointer-events:none; inset:-25px -32px; border-radius:45% 55% 60% 40%; background:radial-gradient(ellipse,#d8c6f4a8,transparent 70%); filter:blur(4px); }
+.testing-focus .performance-value small { font-size:.4em; line-height:1; letter-spacing:0; }
+.slide.active.testing-slide .performance-value::before { animation:performance-glow 3.8s ease-in-out infinite alternate; }
+.slide.active.testing-slide .performance-value { animation:performance-reveal .85s cubic-bezier(.16,1,.3,1) .38s both; }
+@keyframes performance-glow { from { opacity:.5;transform:scale(.88) rotate(-5deg); } to { opacity:1;transform:scale(1.09) rotate(7deg); } }
+@keyframes performance-reveal { from { opacity:0;transform:scale(.9);filter:blur(4px); } to { opacity:1;transform:scale(1);filter:blur(0); } }
+@media (prefers-reduced-motion:reduce) { .slide.active.testing-slide .performance-value,.slide.active.testing-slide .performance-value::before { animation:none; } }
+.testing-focus .performance-value .performance-number { font-size:1em; font-weight:inherit; letter-spacing:inherit; color:inherit; }
+
+/* Tre verifiche sulla stessa linea, attivate in sequenza. */
+.testing-story { align-items:start; }
+.testing-item { position:relative; align-items:flex-start; }
+.testing-item > div:last-child { min-width:0; }
+.testing-item h2 { min-height:2.35em; display:flex; align-items:flex-start; margin:2px 0 10px; }
+.testing-item .testing-mark { position:relative; isolation:isolate; }
+.testing-item .testing-mark::after { content:''; position:absolute; inset:-7px; border:1px solid #a68ae0; border-radius:45% 55% 60% 40%; opacity:0; }
+.slide.active.testing-slide .testing-item .testing-mark::after { animation:testing-halo 2.4s ease-out both; animation-delay:calc(.2s + var(--i)*.55s); }
+.slide.active.testing-slide .testing-item { animation:testing-sequence .8s cubic-bezier(.16,1,.3,1) both; animation-delay:calc(.15s + var(--i)*.35s); }
+.slide.active.testing-slide .testing-item h2 { animation:testing-text .7s ease both; animation-delay:calc(.3s + var(--i)*.35s); }
+@keyframes testing-halo { 0% { opacity:0;transform:scale(.75) rotate(-8deg) } 30% { opacity:.9 } 100% { opacity:.22;transform:scale(1.15) rotate(14deg) } }
+@keyframes testing-sequence { from { opacity:0;transform:translateY(14px) } to { opacity:1;transform:none } }
+@keyframes testing-text { from { opacity:0;filter:blur(3px) } to { opacity:1;filter:blur(0) } }
+@media (max-width:750px) { .testing-item h2 { min-height:0; } }
+@media (prefers-reduced-motion:reduce) { .slide.active.testing-slide .testing-item,.slide.active.testing-slide .testing-item h2,.slide.active.testing-slide .testing-item .testing-mark::after { animation:none!important; } }
+
+/* Etichetta dello scenario su una riga dedicata sotto il valore. */
+.testing-focus .performance-value { display:flex; width:max-content; max-width:100%; margin-bottom:10px; }
+.testing-item > div:last-child > span:not(.performance-number) { display:block; line-height:1.4; }

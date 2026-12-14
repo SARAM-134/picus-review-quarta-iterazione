@@ -1,0 +1,8 @@
+/* Sfondi morbidi senza tagli o bande dritte. */
+.stage[data-slide="2"] { background:radial-gradient(ellipse 62% 64% at 82% 18%,#dfd0f9 0%,transparent 72%),radial-gradient(ellipse 55% 60% at 15% 88%,#f0e9fb 0%,transparent 75%),#fbf9ff; }
+.stage[data-slide="3"] { background:radial-gradient(ellipse 58% 65% at 50% 62%,#ddcef9 0%,transparent 74%),#f9f6ff; }
+.stage[data-slide="4"] { background:radial-gradient(ellipse 60% 65% at 15% 40%,#e7dafa 0%,transparent 74%),radial-gradient(ellipse 45% 50% at 85% 85%,#f0e8fb 0%,transparent 76%),#fcfaff; }
+.stage[data-slide="5"] { background:radial-gradient(ellipse 50% 60% at 78% 56%,#dac7f6 0%,transparent 76%),#faf7ff; }
+.stage[data-slide="6"] { background:radial-gradient(ellipse 48% 58% at 86% 48%,#d1bdf0 0%,transparent 75%),radial-gradient(ellipse 48% 50% at 12% 80%,#ebe0fa 0%,transparent 72%),#fbf9ff; }
+.stage[data-slide="7"] { background:radial-gradient(ellipse 55% 60% at 18% 80%,#e2d2f6 0%,transparent 76%),radial-gradient(ellipse 45% 50% at 88% 20%,#ebe1fa 0%,transparent 73%),#fbf9ff; }
+.stage[data-slide="8"] { background:radial-gradient(ellipse 60% 65% at 80% 55%,#dac8f6 0%,transparent 76%),radial-gradient(ellipse 45% 50% at 15% 25%,#eee5fb 0%,transparent 74%),#fbf9ff; }

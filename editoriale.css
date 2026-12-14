@@ -1,0 +1,39 @@
+/* Direzione editoriale: composizioni libere senza schemi ripetuti. */
+.slide:not(:first-of-type) { isolation:isolate; }
+.slide:not(:first-of-type)::after { position:absolute; z-index:-1; right:1%; top:1%; color:#7145c60d; font-size:clamp(150px,22vw,330px); line-height:.9; font-weight:850; letter-spacing:-.08em; pointer-events:none; animation:editorial-number .9s ease both; }
+.slide:nth-of-type(2)::after { content:'01'; }.slide:nth-of-type(3)::after { content:'02'; }.slide:nth-of-type(4)::after { content:'03'; }.slide:nth-of-type(5)::after { content:'04'; }.slide:nth-of-type(6)::after { content:'05'; }.slide:nth-of-type(7)::after { content:'06'; }
+.slide:not(:first-of-type) .grid { border:0!important; }
+.slide:not(:first-of-type) .grid .card { border:0!important; background:transparent!important; box-shadow:none!important; }
+.slide:not(:first-of-type) .grid .card::before { display:none!important; }
+/* Un percorso libero, con tre livelli e una misura dominante. */
+.slide:nth-of-type(2) .grid { display:grid!important; grid-template-columns:1.2fr 1fr!important; gap:0 6vw!important; }
+.slide:nth-of-type(2) .grid .card:first-child { border:0!important; padding:16px 0!important; }
+.slide:nth-of-type(2) .grid .card:nth-child(2) { margin-top:clamp(8px,2vh,24px); }
+.slide:nth-of-type(2) .grid .card:nth-child(3) { margin-left:clamp(16px,4vw,65px); }
+.slide:nth-of-type(2) .grid .num { color:#b5a0e3!important; }
+/* Il diagramma resta aperto: cornici componenti tenui e flusso animato. */
+.slide:nth-of-type(3) .flow { background:transparent; padding:25px 0; }
+.slide:nth-of-type(3) .flow .node { background:#eee7fb85!important; border:1px solid #c7b5e7!important; box-shadow:none!important; }
+/* Decisioni impaginate come note editoriali sfalsate. */
+.slide:nth-of-type(4) .grid { display:grid!important; grid-template-columns:1fr 1fr 1fr!important; gap:clamp(22px,4vw,65px)!important; }
+.slide:nth-of-type(4) .grid .card { border:0!important; min-height:0!important; padding:0!important; }
+.slide:nth-of-type(4) .grid .card:nth-child(2) { margin-top:clamp(24px,6vh,60px); }
+.slide:nth-of-type(4) .grid .card:nth-child(3) { margin-top:clamp(48px,12vh,120px); }
+.slide:nth-of-type(4) .grid .num { color:#7951cb; }
+/* Un dato al centro, note laterali, senza schede. */
+.slide:nth-of-type(5) .grid .card:nth-child(2) { border:0!important; padding:20px!important; }
+.slide:nth-of-type(5) .grid .card:nth-child(2) .stat { font-size:clamp(70px,8vw,112px)!important; letter-spacing:-.08em; }
+.slide:nth-of-type(5) .grid .card:first-child { align-self:start; }
+.slide:nth-of-type(5) .grid .card:last-child { align-self:end; }
+/* Risultati: grandi numeri sospesi, anziché striscia di celle. */
+.slide:nth-of-type(6) .grid { border:0!important; gap:clamp(22px,4vw,64px)!important; }
+.slide:nth-of-type(6) .grid .card { padding:8px 0!important; min-height:0!important; }
+.slide:nth-of-type(6) .grid .card:nth-child(2) { margin-top:clamp(25px,6vh,60px); }
+.slide:nth-of-type(6) .grid .card:nth-child(3) { margin-top:clamp(50px,11vh,110px); }
+/* Il lavoro diventa un racconto numerico. */
+.slide:nth-of-type(7) .grid .card:last-child { border:0!important; padding-left:0!important; margin-top:clamp(20px,5vh,50px); }
+.slide:nth-of-type(7) .grid .stat { font-size:clamp(68px,8vw,112px)!important; }
+@keyframes editorial-number { from { opacity:0; transform:translateX(20px); } to { opacity:1; transform:none; } }
+@media (max-width:750px) { .slide:nth-of-type(2) .grid,.slide:nth-of-type(4) .grid,.slide:nth-of-type(5) .grid,.slide:nth-of-type(6) .grid,.slide:nth-of-type(7) .grid { grid-template-columns:1fr!important; }.slide:nth-of-type(2) .grid .card:first-child { grid-row:auto; }.slide:nth-of-type(2) .grid .card:nth-child(3) { margin-left:0; }.slide:nth-of-type(4) .grid .card,.slide:nth-of-type(6) .grid .card { margin-top:0!important; }.slide:nth-of-type(5) .grid .card:nth-child(2) { padding:12px 0!important; } }
+@media (max-height:680px) and (min-width:751px) { .slide:nth-of-type(4) .grid .card:nth-child(2),.slide:nth-of-type(6) .grid .card:nth-child(2) { margin-top:15px; }.slide:nth-of-type(4) .grid .card:nth-child(3),.slide:nth-of-type(6) .grid .card:nth-child(3) { margin-top:30px; }.slide:nth-of-type(5) .grid .card:nth-child(2) .stat,.slide:nth-of-type(7) .grid .stat { font-size:60px!important; } }
+@media (prefers-reduced-motion:reduce) { .slide:not(:first-of-type)::after { animation:none; } }

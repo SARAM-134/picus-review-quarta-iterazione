@@ -1,0 +1,25 @@
+/* Decisioni architetturali: sfondo continuo e cinque scelte. */
+.stage:has(.decision-slide.active) { background:radial-gradient(ellipse 52% 55% at 82% 25%,#e9dff8 0%,transparent 75%),radial-gradient(ellipse 48% 55% at 15% 85%,#f0eafa 0%,transparent 75%),#fcfbff; }
+.decision-slide::after { content:none!important; }
+.decision-list { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:clamp(16px,2.4vw,36px); margin-top:clamp(8px,2vh,20px); }
+.decision-item { grid-column:span 2; display:flex; align-items:flex-start; gap:13px; min-width:0; animation:decision-in .65s cubic-bezier(.16,1,.3,1) both; animation-delay:calc(.12s + var(--i)*.12s); }
+.decision-item:nth-child(4) { grid-column:2 / span 2; }.decision-item:nth-child(5) { grid-column:4 / span 2; }
+.decision-item > span { flex-shrink:0; display:inline-block; padding:7px 10px; border-radius:99px; background:#e9def9; color:#6840b3; font-size:11px; font-weight:800; letter-spacing:.03em; }
+.decision-item h2 { margin:2px 0 7px; color:#281b47; font-size:clamp(17px,1.55vw,22px); letter-spacing:-.03em; line-height:1.15; }
+.decision-item p { color:#5f526f; font-size:clamp(13px,1.05vw,16px); line-height:1.45; margin:0; }
+@keyframes decision-in { from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none} }
+@media (max-width:750px) { .decision-list { grid-template-columns:1fr; gap:14px; }.decision-item,.decision-item:nth-child(4),.decision-item:nth-child(5) { grid-column:auto; } }
+@media (max-height:680px) and (min-width:751px) { .decision-list{gap:14px}.decision-item h2{font-size:17px}.decision-item p{font-size:13px} }
+@media (prefers-reduced-motion:reduce) { .decision-item{animation:none!important} }
+
+/* Identità delle decisioni e rimozione della vecchia divisione. */
+.stage:has(.slide:nth-of-type(4).decision-slide.active) { background:radial-gradient(ellipse 52% 55% at 82% 25%,#e9dff8 0%,transparent 75%),radial-gradient(ellipse 48% 55% at 15% 85%,#f0eafa 0%,transparent 75%),#fcfbff; }
+.decision-item { gap:14px; align-items:flex-start; }
+.decision-symbol { flex:0 0 clamp(45px,4vw,58px); width:clamp(45px,4vw,58px); height:clamp(45px,4vw,58px); display:grid; place-items:center; border-radius:42% 58% 57% 43% / 52% 42% 58% 48%; background:radial-gradient(circle at 30% 25%,#fff,#e3d6fa 68%,#ccb5ed); box-shadow:0 6px 20px #7044c31a; }
+.decision-symbol svg { width:68%; fill:none; stroke:#7042c4; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+.decision-id { color:#7851bd; font-size:10px; font-weight:800; letter-spacing:.1em; }
+.decision-item h2 { margin:5px 0 7px; }
+.slide.active.decision-slide .decision-symbol { animation:decision-symbol-in .8s cubic-bezier(.16,1,.3,1) both; animation-delay:calc(.12s + var(--i)*.12s); }
+@keyframes decision-symbol-in { from{opacity:0;transform:scale(.75) rotate(-8deg)}to{opacity:1;transform:scale(1) rotate(0)} }
+@media (max-width:750px) { .decision-symbol { flex-basis:42px;width:42px;height:42px; } }
+@media (prefers-reduced-motion:reduce) { .slide.active.decision-slide .decision-symbol { animation:none!important; } }

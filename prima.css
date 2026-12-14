@@ -1,0 +1,80 @@
+/* Quarta review: composizioni editoriali per le prime quattro slide. */
+.slide:nth-of-type(-n+4) { --ink:#1c1534; --violet:#6544c3; --muted:#625a78; --hair:#c9b9e8; }
+.slide:nth-of-type(-n+4) .intro { position:relative; z-index:2; }
+.slide:nth-of-type(-n+4) h1 { font-family: 'Avenir Next','Helvetica Neue',Arial,sans-serif; font-weight:700; color:var(--ink); letter-spacing:-.055em; }
+.slide:nth-of-type(-n+4) h1 em { font-family:Georgia,serif; font-weight:400; color:#7044c5; }
+.slide:nth-of-type(-n+4) .subtitle { color:#514861; line-height:1.45; }
+.slide:nth-of-type(-n+4) .eyebrow { color:#6742ad; font-size:12px; letter-spacing:.14em; }
+/* Cover: manifesto, logotipo originale e lettering circolare conservati. */
+.slide:nth-of-type(1) .cover { width:100%; grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr); gap:clamp(20px,4vw,70px); }
+.slide:nth-of-type(1) .cover .intro { padding-left:clamp(0px,1vw,18px); }
+.slide:nth-of-type(1) .cover-wordmark { font-family:'Avenir Next','Helvetica Neue',sans-serif; font-size:clamp(18px,1.7vw,24px); letter-spacing:.19em; font-weight:750; color:#7450be; }
+.slide:nth-of-type(1) .cover h1.cover-title { font-size:clamp(49px,6.1vw,91px); line-height:.99; font-weight:700; margin-bottom:22px; }
+.slide:nth-of-type(1) .cover-title em { font-family:Georgia,serif; font-weight:400; }
+.slide:nth-of-type(1) .cover-description { font-size:clamp(17px,1.6vw,22px); line-height:1.48; }
+.slide:nth-of-type(1) .team { max-width:620px; border-top:1px solid #bba8da; padding-top:14px; margin-top:28px; line-height:1.9; font-size:clamp(12px,1vw,14px); color:#5f5474; }
+.slide:nth-of-type(1) .cover .intro:after { display:none; }
+.slide:nth-of-type(1) .motto { margin-top:20px; font-size:12px; letter-spacing:.24em; }
+/* Slide 2: perimetro come elenco editoriale numerato, senza card. */
+.slide:nth-of-type(2) .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(18px,3vw,48px); border:0; margin-top:12px; }
+.slide:nth-of-type(2) .grid .card { position:relative; min-height:175px; padding:24px 12px 8px 0!important; background:transparent!important; border:0!important; border-top:2px solid #9170cf!important; border-radius:0!important; box-shadow:none!important; backdrop-filter:none!important; }
+.slide:nth-of-type(2) .grid .card:before { display:none; }
+.slide:nth-of-type(2) .grid .num { display:block; font-family:Georgia,serif; font-size:clamp(29px,3vw,45px); letter-spacing:-.04em; font-weight:400; color:#7957c0; }
+.slide:nth-of-type(2) .grid h2 { margin:13px 0 8px; font-size:clamp(20px,1.8vw,25px); color:var(--ink); }
+.slide:nth-of-type(2) .grid p { font-size:clamp(14px,1.13vw,17px); line-height:1.5; color:var(--muted); }
+.slide:nth-of-type(2) .band { margin-top:22px; background:#f6eee4; border-left:3px solid #af8149; color:#694d31; }
+/* Slide 3: segnali in movimento su un percorso aperto, senza scatole. */
+.slide:nth-of-type(3) .flow { gap:0; align-items:flex-start; margin:clamp(20px,4vh,42px) 0 20px; }
+.slide:nth-of-type(3) .flow .node { min-height:175px; padding:2px 4px 8px!important; background:transparent!important; border:0!important; border-radius:0!important; box-shadow:none!important; backdrop-filter:none!important; }
+.slide:nth-of-type(3) .flow .node:before { content:''; display:block; width:15px; height:15px; border-radius:50%; margin:0 0 27px; background:#7044c5; box-shadow:0 0 0 6px #e8defa; }
+.slide:nth-of-type(3) .flow .node strong { display:block; color:#271a43; font-size:clamp(22px,2vw,29px); margin-bottom:12px; }
+.slide:nth-of-type(3) .flow .node span { color:#514861; font-size:clamp(14px,1.2vw,17px); line-height:1.5; }
+.slide:nth-of-type(3) .flow .edge { width:clamp(35px,5vw,75px); flex:none; height:2px; margin-top:8px; align-self:flex-start; background:#a98dd8; }
+.slide:nth-of-type(3) .flow .edge:after { content:''; display:block; position:absolute; top:-4px; width:10px; height:10px; border:0; border-radius:50%; background:#6531d0; box-shadow:0 0 12px #8960d4; animation:prima-travel 2.8s linear infinite; animation-delay:calc(var(--i)*.4s); }
+.slide:nth-of-type(3) .band { margin-top:12px; background:#f4effb; border-color:#8660c6; color:#55446e; }
+@keyframes prima-travel { from { left:0;opacity:.5 } 20%,80% { opacity:1 } to { left:calc(100% - 10px);opacity:.5 } }
+/* Slide 4: capitoli ADR come righe, con un ritmo verticale. */
+.slide:nth-of-type(4) .grid { display:block; border:0; }
+.slide:nth-of-type(4) .grid .card { display:grid; grid-template-columns:minmax(120px, .7fr) minmax(200px,1.2fr) minmax(280px,2fr); align-items:center; gap:20px; min-height:90px; padding:18px 0!important; background:transparent!important; border:0!important; border-bottom:1px solid #cfc0e7!important; border-radius:0!important; box-shadow:none!important; backdrop-filter:none!important; }
+.slide:nth-of-type(4) .grid .card:first-child { border-top:2px solid #8e6aca!important; }
+.slide:nth-of-type(4) .grid .card:before { display:none; }
+.slide:nth-of-type(4) .grid .num { font-size:12px; font-weight:800; letter-spacing:.08em; color:#7042bc; }
+.slide:nth-of-type(4) .grid h2 { margin:0; color:#271a43; font-size:clamp(19px,1.8vw,25px); }
+.slide:nth-of-type(4) .grid p { margin:0; color:#514861; font-size:clamp(14px,1.15vw,17px); line-height:1.45; }
+@media (max-width:750px) {
+ .slide:nth-of-type(1) .cover { grid-template-columns:1fr; gap:10px; }
+ .slide:nth-of-type(1) .team { font-size:12px; margin-top:14px; }
+ .slide:nth-of-type(2) .grid { grid-template-columns:1fr; gap:14px; }
+ .slide:nth-of-type(2) .grid .card { min-height:0; padding:12px 0!important; }
+ .slide:nth-of-type(2) .grid h2 { margin:5px 0; }
+ .slide:nth-of-type(3) .flow { flex-direction:column; gap:0; }
+ .slide:nth-of-type(3) .flow .node { min-height:0; padding:8px 0!important; }
+ .slide:nth-of-type(3) .flow .node:before { margin:0 0 8px; }
+ .slide:nth-of-type(3) .flow .edge { width:2px; height:22px; margin:0 0 0 7px; }
+ .slide:nth-of-type(3) .flow .edge:after { animation:none; left:-4px; top:6px; }
+ .slide:nth-of-type(4) .grid .card { display:block; min-height:0; padding:13px 0!important; }
+ .slide:nth-of-type(4) .grid h2 { margin:6px 0; }
+}
+@media (prefers-reduced-motion:reduce) { .slide:nth-of-type(3) .flow .edge:after { animation:none!important; left:45%; } }
+/* Preserva i contorni dei componenti richiesti in precedenza, senza card bianche. */
+.slide:nth-of-type(3) .flow .node { padding:18px 20px!important; border:1px solid #c9b9e8!important; background:#ece3fb99!important; border-radius:4px!important; }
+.slide:nth-of-type(3) .flow .edge { margin-top:26px; }
+@media (max-width:750px) { .slide:nth-of-type(3) .flow .node { width:100%; padding:14px!important; } .slide:nth-of-type(3) .flow .edge { margin:0 0 0 7px; } }
+/* Compattazione prudente per schermi bassi. */
+@media (min-width:751px) and (max-height:680px) {
+ .slide:nth-of-type(-n+4) .eyebrow { margin-bottom:7px; }
+ .slide:nth-of-type(-n+4) h1 { margin-bottom:8px; }
+ .slide:nth-of-type(-n+4) .subtitle { margin-bottom:14px; }
+ .slide:nth-of-type(1) .cover h1.cover-title { font-size:clamp(43px,5vw,68px); margin-bottom:12px; }
+ .slide:nth-of-type(1) .team { margin-top:14px; padding-top:9px; line-height:1.55; }
+ .slide:nth-of-type(1) .orb { height:260px; }
+ .slide:nth-of-type(1) .outer-seal { width:260px; height:260px; }
+ .slide:nth-of-type(1) .seal-background { width:220px; height:220px; }
+ .slide:nth-of-type(1) .squad-center { width:205px; }
+ .slide:nth-of-type(1) .motto { margin-top:8px; }
+ .slide:nth-of-type(2) .grid .card { min-height:145px; padding-top:14px!important; }
+ .slide:nth-of-type(2) .grid h2 { margin:8px 0 5px; }
+ .slide:nth-of-type(3) .flow { margin:14px 0 10px; }
+ .slide:nth-of-type(3) .flow .node { min-height:150px; }
+ .slide:nth-of-type(4) .grid .card { min-height:70px; padding:10px 0!important; }
+}

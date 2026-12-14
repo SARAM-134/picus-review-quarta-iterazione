@@ -1,0 +1,56 @@
+/* Slide 2: tre funzionalità rivelate al clic. */
+.feature-slide .feature-sequence { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(20px,4vw,70px); align-items:start; margin-top:clamp(10px,2vh,24px); }
+.feature-slide .feature-item[hidden] { display:none!important; }
+.feature-slide .feature-item { min-width:0; color:#2b1d49; animation:feature-appear .65s cubic-bezier(.16,1,.3,1) both; }
+.feature-slide .feature-visual { position:relative; isolation:isolate; display:grid; place-items:center; width:clamp(105px,11vw,155px); aspect-ratio:1; margin-bottom:18px; }
+.feature-slide .feature-visual::before { content:''; position:absolute; z-index:-1; inset:3%; border-radius:43% 57% 62% 38% / 49% 39% 61% 51%; background:radial-gradient(circle at 30% 25%,#fff,#e3d6fa 64%,#c9b0ee); box-shadow:0 12px 28px #7044c326; animation:feature-breathe 5s ease-in-out infinite alternate; }
+.feature-slide .feature-item:nth-child(2) .feature-visual::before { border-radius:57% 43% 38% 62% / 40% 58% 42% 60%; animation-delay:-1s; }
+.feature-slide .feature-item:nth-child(3) .feature-visual::before { border-radius:48% 52% 43% 57% / 58% 47% 53% 42%; animation-delay:-2s; }
+.feature-slide .feature-visual svg { width:68%; fill:none; stroke:#7042c4; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; animation:feature-icon 4s ease-in-out infinite alternate; }
+.feature-slide .feature-number { color:#8d6ac9; font-size:12px; font-weight:800; letter-spacing:.16em; }
+.feature-slide .feature-item h2 { font-size:clamp(20px,1.8vw,27px); line-height:1.15; letter-spacing:-.03em; margin:9px 0; }
+.feature-slide .feature-item p { color:#5f526f; font-size:clamp(14px,1.15vw,17px); line-height:1.5; margin:0; max-width:32ch; }
+.feature-guidance { margin-top:clamp(20px,4vh,40px); color:#786494; font-size:12px; font-weight:700; letter-spacing:.05em; }
+@keyframes feature-appear { from { opacity:0;transform:translateY(14px) scale(.97); } to { opacity:1;transform:none; } }
+@keyframes feature-breathe { from { transform:rotate(-5deg) scale(.96); } to { transform:rotate(7deg) scale(1.05); } }
+@keyframes feature-icon { from { transform:translateY(2px); } to { transform:translateY(-3px); } }
+@media (max-width:750px) { .feature-slide .feature-sequence { grid-template-columns:1fr; gap:15px; }.feature-slide .feature-item { display:grid; grid-template-columns:74px 1fr; column-gap:16px; align-items:center; }.feature-slide .feature-visual { grid-row:1 / 4; width:74px; margin:0; }.feature-slide .feature-item h2 { margin:3px 0; }.feature-guidance { margin-top:15px; } }
+@media (max-height:680px) and (min-width:751px) { .feature-slide .feature-visual { width:100px; margin-bottom:8px; }.feature-slide .feature-guidance { margin-top:14px; } }
+@media (prefers-reduced-motion:reduce) { .feature-slide .feature-item,.feature-slide .feature-visual::before,.feature-slide .feature-visual svg { animation:none!important; } }
+
+/* Sfondo della slide 2: chiaro, continuo e senza numero gigante. */
+.stage[data-slide="2"] { background:radial-gradient(ellipse 52% 55% at 82% 25%,#e9dff8 0%,transparent 75%),radial-gradient(ellipse 48% 55% at 15% 85%,#f0eafa 0%,transparent 75%),#fcfbff; }
+.slide:nth-of-type(2)::after { content:none!important; }
+/* Sovrascrive anche la precedente campitura diagonale. */
+.stage:has(.slide:nth-of-type(2).active) { background:radial-gradient(ellipse 52% 55% at 82% 25%,#e9dff8 0%,transparent 75%),radial-gradient(ellipse 48% 55% at 15% 85%,#f0eafa 0%,transparent 75%),#fcfbff; }
+
+/* Miniature illustrative rivelate da mouse, tastiera o tocco. */
+.feature-slide .feature-item { position:relative; }
+.feature-slide .feature-visual { cursor:pointer; outline-offset:6px; }
+.feature-slide .feature-visual:focus-visible { outline:3px solid #7642c5; border-radius:50%; }
+.feature-slide .feature-preview { position:absolute; z-index:20; left:clamp(75px,8vw,125px); top:10px; width:clamp(230px,23vw,300px); border:1px solid #d5c9eb; border-radius:12px; background:#fff; box-shadow:0 20px 50px #39235b40; overflow:hidden; opacity:0; visibility:hidden; transform:translateY(8px) scale(.97); transition:opacity .2s ease,transform .2s ease,visibility .2s; pointer-events:none; }
+.feature-slide .feature-item:last-child .feature-preview { left:auto; right:40%; }
+.feature-slide .feature-visual:hover ~ .feature-preview,.feature-slide .feature-visual:focus-visible ~ .feature-preview,.feature-slide .feature-item.preview-open .feature-preview { opacity:1;visibility:visible;transform:none; }
+.feature-preview-top { display:flex; align-items:center; gap:8px; padding:10px 12px; background:#f6f2fc; color:#402778; }
+.feature-preview-mark { display:grid;place-items:center;width:25px;height:25px;background:#7143cb;color:white;border-radius:7px;font-size:12px;font-weight:800; }
+.feature-preview-top b,.feature-preview-top small { display:block;font-size:10px;line-height:1.3; }
+.feature-preview-top small { color:#786b8e;font-size:9px; }
+.feature-preview-top i { margin-left:auto;color:#786b8e;font-size:9px;font-style:normal; }
+.feature-preview-content { padding:14px;color:#271a43; }
+.feature-preview-content > strong { display:block;font-size:15px;margin-bottom:10px; }
+.feature-preview-content > div { display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-top:1px solid #eee8f5;font-size:10px; }
+.feature-preview-content > div span { color:#746b81; }.feature-preview-content > div b { text-align:right; }
+@media (max-width:750px) { .feature-slide .feature-preview,.feature-slide .feature-item:last-child .feature-preview { left:70px;right:auto;top:15px;width:min(245px,calc(100vw - 130px)); } }
+@media (prefers-reduced-motion:reduce) { .feature-slide .feature-preview { transition:none; } }
+/* Il titolo si solleva prima della sequenza automatica. */
+.feature-slide .intro { transition:transform 1.6s cubic-bezier(.22,1,.36,1); }
+.feature-slide.feature-ready .intro { transform:translateY(-18px); }
+@media (prefers-reduced-motion:reduce) { .feature-slide .intro { transition:none; }.feature-slide.feature-ready .intro { transform:none; } }
+
+.feature-slide .intro { transition:transform 2.2s cubic-bezier(.37,0,.2,1); }
+@media (prefers-reduced-motion:reduce) { .feature-slide .intro { transition:none; } }
+
+/* Evita che l'animazione precedente blocchi la transizione del titolo. */
+.slide.active.feature-slide .intro { animation:none!important; transform:translateY(0); transition:transform 3s cubic-bezier(.45,0,.25,1); }
+.slide.active.feature-slide.feature-ready .intro { transform:translateY(-28px); }
+@media (prefers-reduced-motion:reduce) { .slide.active.feature-slide .intro { transition:none; }.slide.active.feature-slide.feature-ready .intro { transform:none; } }
