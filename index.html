@@ -1,0 +1,150 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PICUS · Quarta Review</title><style>
+*{box-sizing:border-box}body{margin:0;color:#231644;background:#f8f6ff;font-family:Inter,Arial,sans-serif}.stage{height:100vh;min-height:600px;position:relative;overflow:hidden;padding:32px 5vw 25px;display:flex;flex-direction:column;background:radial-gradient(ellipse at 87% 14%,#e7dfff 0,transparent 35%),linear-gradient(135deg,#fff,#f8f5ff 75%,#efe9ff)}.stage:before{content:'';position:absolute;inset:0 auto 0 0;width:8px;background:#7044d8}.top{height:67px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e3dcf4}.brand{display:flex;align-items:center;gap:14px;color:#48337e;font-size:12px;letter-spacing:.13em;font-weight:800}.brand img{height:45px;width:45px;object-fit:contain}.brand .picus{height:52px;width:52px}.meta{color:#7b6c9a;font-size:11px;letter-spacing:.14em;text-align:right;font-weight:700}.content{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;max-width:1450px;width:100%;margin:auto;min-height:0}.eyebrow{color:#7951d2;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:800;margin-bottom:12px}h1{font-size:clamp(35px,4vw,62px);letter-spacing:-.045em;line-height:1.04;margin:0 0 14px}h1 em{font-family:Georgia,serif;color:#7650d1;font-weight:400}.subtitle{font-size:clamp(16px,1.55vw,21px);color:#6b6380;margin:0 0 25px}.cover{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px}.cover h1{font-size:clamp(70px,9vw,140px);letter-spacing:-.07em}.cover .subtitle{font-size:26px}.orb{position:relative;display:grid;place-items:center;height:320px}.orb:before,.orb:after{content:'';position:absolute;width:280px;height:280px;border:1px solid #a68bea;border-radius:50%;animation:spin 20s linear infinite}.orb:after{width:330px;height:330px;border-style:dashed;animation-direction:reverse;opacity:.5}.orb img{width:210px;height:210px;object-fit:contain;filter:drop-shadow(0 16px 18px #5225aa30)}.motto{text-align:center;color:#7950d2;font-weight:800;letter-spacing:.2em;margin-top:12px}.team{margin-top:24px;color:#73688c;font-size:13px;line-height:1.8}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{position:relative;padding:22px;border:1px solid #e1d9f5;background:#fff9;border-radius:16px;box-shadow:0 12px 30px #4933770c;min-height:130px;animation:up .7s both;animation-delay:calc(var(--i)*.16s)}.card .num{font-size:12px;font-weight:800;letter-spacing:.14em;color:#987bdf}.card h2{font-size:20px;margin:10px 0 8px;letter-spacing:-.025em}.card p{color:#6a627c;font-size:15px;line-height:1.45;margin:0}.band{margin-top:16px;padding:13px 18px;border-left:3px solid #f5ad45;background:#fff8e9;color:#6b522f;font-size:14px;line-height:1.4}.flow{display:flex;align-items:stretch;gap:12px;margin:10px 0 18px}.node{flex:1;position:relative;background:#fff;border:1px solid #ded5f5;border-radius:16px;padding:25px;min-height:155px;animation:up .8s both;animation-delay:calc(var(--i)*.25s)}.node strong{display:block;color:#442784;font-size:21px;margin-bottom:12px}.node span{font-size:14px;color:#736987;line-height:1.5}.edge{width:50px;align-self:center;height:2px;background:#b89ce9;position:relative}.edge:after{content:'●';position:absolute;top:-9px;color:#7545db;animation:travel 2.3s linear infinite;animation-delay:calc(var(--i)*.5s)}.foot{height:42px;border-top:1px solid #e4dcf5;display:flex;align-items:center;justify-content:space-between;color:#8a7aa8;font-size:11px;font-weight:700;letter-spacing:.08em}.controls{display:flex;align-items:center;gap:8px}.controls button{border:1px solid #dcd0f2;border-radius:9px;padding:8px 13px;background:#fff;color:#5e3aaf;font-weight:700;cursor:pointer}.controls button:disabled{opacity:.35}.page{font-size:19px;color:#7445ce;margin-left:10px}.stat{font-size:clamp(30px,4vw,52px);font-weight:800;color:#6942cb;letter-spacing:-.05em}.status{color:#aa6920}.slide{display:none}.slide.active{display:flex}.slide.active .intro{animation:up .65s both}@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes travel{from{left:0}to{left:85%}}@media(max-width:750px){.stage{height:auto;min-height:100vh;overflow:auto;padding:20px}.cover{grid-template-columns:1fr}.orb{height:180px}.orb img{width:130px;height:130px}.orb:before{width:170px;height:170px}.orb:after{width:195px;height:195px}.grid{grid-template-columns:1fr}.flow{flex-direction:column}.edge{width:2px;height:25px}.node{min-height:0}.foot{position:sticky;bottom:0;background:#f8f6ff}.meta{display:none}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important}}
+
+/* Logo tridimensionale e superfici di luce */
+.orb{perspective:900px}.orb img{animation:logo-float 5s ease-in-out infinite;transform-style:preserve-3d;will-change:transform;filter:drop-shadow(0 18px 14px #4c288b40)}
+.orb:before{border:2px solid #9a72e6;box-shadow:0 0 34px #a477e533,inset 0 0 28px #fff}
+.orb:after{border-color:#bca2eb;box-shadow:0 0 50px #aa8be922}
+.stage:after{content:'';position:absolute;z-index:0;pointer-events:none;right:-10vw;top:-25vh;width:48vw;height:80vh;border-radius:48%;background:linear-gradient(130deg,#ffffff70,#bda7ed35,#ffffff05);filter:blur(16px);animation:glow 11s ease-in-out infinite alternate}
+.top,.content,.foot{z-index:1}.card,.node{background:linear-gradient(135deg,#fffffff0,#ffffff9c);border-color:#ffffffeb;box-shadow:0 14px 40px #4d2a8720,inset 0 1px #fff;backdrop-filter:blur(18px)}
+.edge:after{box-shadow:0 0 12px #8a56e6,0 0 22px #8a56e6}
+@keyframes logo-float{0%,100%{transform:translateY(0) rotateY(-12deg) rotateZ(-2deg)}50%{transform:translateY(-13px) rotateY(12deg) rotateZ(2deg)}}
+@keyframes glow{from{transform:translate(-5%,0) rotate(-12deg)}to{transform:translate(5%,8%) rotate(9deg)}}
+@media(prefers-reduced-motion:reduce){.orb img,.stage:after{animation:none}}
+
+/* Identità Architecture Squad: segni architettonici e contrasti editoriali. */
+.stage{background:radial-gradient(ellipse at 86% 13%,#ddd0fd 0,transparent 37%),linear-gradient(130deg,#fff 0%,#f8f6ff 55%,#ede7fb 100%)}
+.stage:before{width:7px;background:linear-gradient(#412385,#9361ed,#492a91)}
+.top{height:70px;border-color:#cfc1e9}.brand{color:#432478}.brand img{filter:drop-shadow(0 3px 4px #6545a220)}
+.meta{color:#705c92}.content{max-width:1450px}.eyebrow{display:flex;align-items:center;gap:11px;color:#7644d2}.eyebrow:before{content:'';width:30px;height:2px;background:#a887e7}
+h1{font-size:clamp(39px,4.2vw,66px);letter-spacing:-.055em}.subtitle{color:#625778;max-width:80ch}
+.cover{grid-template-columns:1.15fr .85fr}.cover h1{font-size:clamp(82px,10vw,148px);color:#281451}.cover .subtitle{font-size:clamp(26px,2.4vw,36px);color:#433261}.cover .subtitle strong{color:#7444d4}
+.cover .intro:after{content:'';display:block;width:130px;height:5px;margin-top:27px;background:linear-gradient(90deg,#7646db,#d6c5fc);border-radius:8px}.team{font-size:14px;color:#5e5571}
+.orb{height:360px}.orb:before{width:300px;height:300px;border:2px solid #9a72e6}.orb:after{width:370px;height:370px;border:1px dashed #a98be7}.orb img{width:235px;height:235px}
+.grid{gap:0;border-top:2px solid #d5c7ef;border-bottom:1px solid #ded5ee}.card{background:transparent!important;backdrop-filter:none!important;box-shadow:none!important;border:0!important;border-radius:0;padding:24px 24px 22px 4px;min-height:180px}.card+.card{border-left:1px solid #d5c7ef!important;padding-left:28px}.card:before{content:'';position:absolute;left:0;top:-2px;height:3px;width:42px;background:#7a4cd8}.card+.card:before{left:28px}.card .num{font-size:12px;color:#8156d6}.card h2{font-size:23px;margin:17px 0 11px}.card p{font-size:16px;line-height:1.5;color:#635a75}.stat{font-size:clamp(39px,4.5vw,65px);margin:10px 0 3px;color:#7041cf}
+.flow{gap:0;align-items:center}.node{background:#fffafee0;border:1px solid #d4c2ed;border-radius:4px;min-height:190px;padding:27px;box-shadow:0 15px 40px #4c288b12!important}.node:before{content:'';display:block;width:34px;height:4px;background:#9265e2;margin-bottom:20px}.node strong{font-size:24px}.node span{font-size:16px}.edge{width:62px;background:#9064df;height:2px;flex-shrink:0}.edge:after{top:-11px;font-size:16px}
+.band{background:#fff9ed;color:#6b522f;border-color:#e9a23c;padding:14px 18px;font-size:14px}.foot{border-color:#d6caeb;color:#76678d}.controls button{border-color:#cfc0e8;background:#ffffffa8}.controls button:hover{background:#eee5ff;color:#4b288c}
+@media(max-width:750px){.grid{border:0}.card+.card{border-left:0!important;border-top:1px solid #d5c7ef!important;padding-left:4px}.card+.card:before{left:0}.card{min-height:0}.flow{gap:8px}.edge{width:2px;height:25px}.orb{height:190px}.orb img{width:140px;height:140px}.orb:before{width:180px;height:180px}.orb:after{width:210px;height:210px}}
+
+/* Composizioni differenziate, con diagramma aperto. */
+/* Componenti incorniciati, punti animati senza glifi né riquadri. */
+.slide:nth-of-type(3) .node{border:1px solid #d4c2ed!important;background:#fffafee0!important;box-shadow:0 15px 40px #4c288b12!important;border-radius:4px;padding:27px;min-height:190px}
+.slide:nth-of-type(3) .node:before{content:'';display:block;width:34px;height:4px;border-radius:0;background:#9265e2;box-shadow:none;margin:0 0 20px}
+.slide:nth-of-type(3) .edge:after{content:'';display:block;width:10px;height:10px;top:-4px;border:0;border-radius:50%;background:#7545db;box-shadow:0 0 12px #8a56e6}
+.slide:nth-of-type(2) .grid{border:0;gap:14px}.slide:nth-of-type(2) .card{padding:22px!important;border:1px solid #e4dbf5!important;border-radius:14px;background:#ffffffa8!important}.slide:nth-of-type(2) .card:before{display:none}
+.slide:nth-of-type(4) .grid{display:block;border-top:2px solid #cbbbeb}.slide:nth-of-type(4) .card{display:grid;grid-template-columns:150px 290px 1fr;align-items:center;min-height:90px;padding:14px 0!important;border:0!important;border-bottom:1px solid #ddd2ee!important}.slide:nth-of-type(4) .card:before{display:none}.slide:nth-of-type(4) .card h2{margin:0}.slide:nth-of-type(4) .card p{margin:0}
+.slide:nth-of-type(5) .grid{border:0;gap:24px}.slide:nth-of-type(5) .card{border:0!important;border-left:3px solid #8e63de!important;padding:14px 20px!important}.slide:nth-of-type(5) .card:before{display:none}.slide:nth-of-type(5) .card:nth-child(3){border-color:#d39751!important}
+.slide:nth-of-type(6) .grid{border:0;gap:14px}.slide:nth-of-type(6) .card{padding:24px!important;border:0!important;border-radius:15px;background:#eee7fc!important}.slide:nth-of-type(6) .card:before{display:none}
+.slide:nth-of-type(7) .grid{border:0;gap:20px}.slide:nth-of-type(7) .card{padding:20px 10px 18px 0!important;border:0!important}.slide:nth-of-type(7) .card:before{display:none}.slide:nth-of-type(7) .card .stat{font-size:clamp(52px,6vw,86px)}
+.slide:nth-of-type(8) .grid{border:0;gap:16px}.slide:nth-of-type(8) .card{border:0!important;padding:22px!important;background:#f0eafa!important;border-radius:12px}.slide:nth-of-type(8) .card:before{display:none}
+@media(max-width:750px){.slide:nth-of-type(4) .card{display:block}.slide:nth-of-type(4) .card h2{margin:8px 0}.slide:nth-of-type(3) .edge{align-self:flex-start;margin:0 0 0 15px;width:2px;height:25px}}
+
+/* Chiusura: un percorso di consegna animato. */
+.next-slide { justify-content:center; }
+.next-intro { margin-bottom:clamp(15px,3vh,36px); }
+.next-intro h1 { font-size:clamp(58px,7vw,100px); }
+.next-path { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); position:relative; gap:30px; padding:0 12px; }
+.next-track { position:absolute; left:37px; right:20%; top:26px; height:2px; background:#d5c9ed; overflow:hidden; }
+.next-track span { display:block; width:100%; height:100%; background:linear-gradient(90deg,#6a3bd0,#ae91ea); transform-origin:left; animation:path-reveal 2.2s ease both .25s; }
+.next-step { position:relative; z-index:1; animation:step-reveal .7s both; animation-delay:calc(.25s + var(--i)*.38s); }
+.next-point { width:52px; height:52px; display:grid; place-items:center; border-radius:50%; color:#fff; background:#7044d8; box-shadow:0 0 0 8px #f6f2ff,0 8px 24px #7044d83b; font-size:13px; font-weight:800; }
+.next-step:last-child .next-point { background:#27174e; }
+.next-copy { padding-top:22px; max-width:325px; }
+.next-copy small { color:#7851cd; font-size:11px; font-weight:800; letter-spacing:.16em; }
+.next-copy h2 { margin:11px 0; color:#27174e; font-size:clamp(23px,2.4vw,36px); line-height:1.08; letter-spacing:-.04em; }
+.next-copy p { margin:0; color:#625a73; font-size:15px; line-height:1.5; }
+.next-end { display:flex; align-items:center; gap:16px; margin-top:clamp(25px,6vh,60px); color:#8c79b0; font-size:11px; letter-spacing:.16em; }
+.next-end:before { content:''; width:50px; height:1px; background:#a78bdc; }
+.next-end strong { color:#7044d8; }
+@keyframes path-reveal { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+@keyframes step-reveal { from { opacity:0; transform:translateY(15px) } to { opacity:1; transform:none } }
+@media(max-width:750px){.next-path{grid-template-columns:1fr;gap:22px;padding:0}.next-track{left:25px;top:20px;bottom:25px;right:auto;width:2px;height:auto}.next-track span{height:100%;transform-origin:top;animation:none}.next-step{display:flex;gap:20px}.next-point{flex:0 0 52px}.next-copy{padding:0}.next-copy h2{margin:4px 0}.next-copy h2 br{display:none}.next-end{margin:28px 0}}
+
+/* Copertina: gerarchia e collegamento luminoso. */
+.cover .intro { position:relative; z-index:2; }
+.cover-wordmark { color:#6f45cb; font-size:clamp(20px,2.1vw,30px); letter-spacing:.19em; font-weight:850; margin:0 0 15px; animation:cover-in .8s both .15s; }
+.cover h1.cover-title { font-size:clamp(48px,5.7vw,88px); line-height:1.04; letter-spacing:-.055em; color:#281451; animation:cover-in .85s both .4s; }
+.cover-title em { color:#7650d1; font-weight:400; }
+.cover-description { color:#443660; font-size:clamp(17px,1.6vw,22px); line-height:1.5; animation:cover-in .8s both .65s; }
+.cover-description span { color:#756b88; font-size:.72em; }
+.cover .intro:after { width:min(240px,45%); height:2px; margin-top:22px; background:linear-gradient(90deg,#7646db,#d6c5fc,transparent); transform-origin:left; animation:cover-line 1.4s both .7s; }
+.cover .orb:before { animation:spin 20s linear infinite,cover-orbit 1.2s both .45s; }
+.cover .orb:after { animation:spin 27s linear infinite reverse,cover-orbit 1.2s both .7s; }
+.cover .team { animation:cover-in .8s both 1s; }
+.cover .orb { isolation:isolate; }
+.cover .orb:after { box-shadow:0 0 30px #9971e633; }
+.cover .motto { animation:cover-in .9s both 1s; }
+.cover::after { content:''; position:absolute; z-index:0; left:38%; right:15%; top:48%; height:1px; pointer-events:none; background:linear-gradient(90deg,transparent,#a77be6,#f3eaff); box-shadow:0 0 15px #b58bea; transform-origin:left; animation:cover-line 1.8s both .8s; }
+@keyframes cover-in { from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)} }
+@keyframes cover-line { from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)} }
+@keyframes cover-orbit { from{opacity:0}to{opacity:1} }
+@media(max-width:750px){.cover .cover-title{font-size:clamp(42px,10vw,62px)}.cover::after{display:none}}
+@media(prefers-reduced-motion:reduce){.cover .orb:before,.cover .orb:after,.cover .motto,.cover-wordmark,.cover .cover-title,.cover-description,.cover .team,.cover::after,.cover .intro:after{animation:none!important}}
+
+/* Logo originale, senza linea centrale e senza effetti aggiunti. */
+.cover::after { display:none!important; }
+.cover .orb::before,.cover .orb::after { display:none!important; }
+.cover .orb img { width:235px; height:235px; object-fit:contain; filter:none; animation:logo-simple 5s ease-in-out infinite; }
+@keyframes logo-simple { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-7px); } }
+@media (max-width:750px) { .cover .orb img { width:140px; height:140px; } }
+@media (prefers-reduced-motion:reduce) { .cover .orb img { animation:none; } }
+
+/* Sigillo vettoriale della copertina, testo circolare indipendente. */
+.cover .orb { height:360px; perspective:900px; }
+.cover .squad-seal { width:min(340px,100%); height:auto; overflow:visible; filter:drop-shadow(0 16px 16px #56359830); animation:seal-float 5s ease-in-out infinite; }
+.seal-halo { fill:#f9f6ff; stroke:#e3d8f6; stroke-width:1; }
+.seal-ring { fill:none; stroke:#b79ae9; stroke-width:1.2; }
+.seal-rotating { transform-origin:200px 200px; animation:seal-turn 25s linear infinite; }
+.seal-type { fill:#7140d1; font-family:Georgia,serif; font-size:14px; font-weight:600; letter-spacing:2.1px; }
+.seal-dot { fill:#9468df; }
+.seal-center text { fill:#743cda; font-family:Georgia,serif; font-size:43px; font-weight:700; letter-spacing:-1px; }
+.seal-center path { fill:none; stroke:#b291e9; stroke-width:2; stroke-linecap:round; }
+@keyframes seal-turn { to { transform:rotate(360deg); } }
+@keyframes seal-float { 0%,100% { transform:translateY(0) rotateY(-5deg); } 50% { transform:translateY(-8px) rotateY(5deg); } }
+@media (max-width:750px) { .cover .orb { height:205px; }.cover .squad-seal { width:180px; } }
+@media (prefers-reduced-motion:reduce) { .cover .squad-seal,.seal-rotating { animation:none; } }
+
+/* Logo originale fermo, dicitura esterna ruotante. */
+.cover .orb { position:relative; height:380px; }
+.cover .orb img.original-squad-logo { position:relative; z-index:2; width:230px; height:230px; object-fit:contain; filter:none; animation:none; }
+.cover .outer-seal { position:absolute; z-index:3; width:360px; height:360px; overflow:visible; animation:outer-turn 25s linear infinite; }
+.outer-type { fill:#7542d5; font-family:Georgia,serif; font-size:17px; font-weight:700; letter-spacing:1px; }
+@keyframes outer-turn { to { transform:rotate(360deg); } }
+@media (max-width:750px) { .cover .orb { height:225px; }.cover .orb img.original-squad-logo { width:145px; height:145px; }.cover .outer-seal { width:215px; height:215px; } }
+@media (prefers-reduced-motion:reduce) { .cover .outer-seal { animation:none; } }
+
+/* Centro del logo ricostruito senza la vecchia dicitura circolare. */
+.cover .squad-center { position:relative; z-index:2; width:230px; height:auto; overflow:visible; }
+.squad-title { font-family:Georgia,serif; font-size:42px; font-weight:800; fill:#854dff; letter-spacing:-1.6px; }
+.squad-names { font-family:Georgia,serif; font-size:11.5px; fill:#854dff; }
+.cover .outer-seal { animation-duration:55s; }
+@media (max-width:750px) { .cover .squad-center { width:145px; } }
+</style></head><body><div class="stage"><header class="top"><div class="brand"><img class="picus" src="picus.png" alt="PICUS"><img src="architecture_squad_logo_trasparente.png" alt="Architecture Squad"><span>ARCHITECTURE<br>SQUAD</span></div><div class="meta">SOFTWARE ARCHITECTURE DESIGN<br>GRUPPO 02 · REVIEW 04</div></header>
+<section class="content slide active"><div class="cover"><div class="intro"><div class="eyebrow">17 Dicembre 2026 · Quarta Review</div><div class="cover-wordmark">PICUS</div><h1 class="cover-title">Dalle Scelte<br>Alle <em>Evidenze</em></h1><p class="cover-description">Quarta Review di Sviluppo<br><span>Pre-assessment in vista dell’orale del 21 dicembre</span></p><div class="team">Daniele Di Sarno · Andrea Lieto · Federica Mottola · Sara Martino<br>Valentino Alberobello · Francesco Pio Mainolfi · Luigi Gargiulo · Giuseppe D’Angelo</div></div><div><div class="orb"><span class="seal-background" aria-hidden="true"></span><svg class="original-squad-logo squad-center" viewBox="0 0 360 245" role="img" aria-label="Architecture Squad, con i nomi del gruppo"><text x="180" y="94" text-anchor="middle" class="squad-title">Architecture</text><text x="180" y="145" text-anchor="middle" class="squad-title">Squad</text><text x="180" y="180" text-anchor="middle" class="squad-names">Federica Sara Valentino Francesco</text><text x="180" y="195" text-anchor="middle" class="squad-names">Luigi Andrea Giuseppe</text><text x="180" y="210" text-anchor="middle" class="squad-names">Daniele</text></svg><svg class="outer-seal" viewBox="0 0 400 400" aria-label="Software Architecture Design, anno accademico 2026–2027"><defs><path id="outerPath" d="M200,200 m-174,0 a174,174 0 1,1 348,0 a174,174 0 1,1 -348,0"/></defs><text class="outer-type"><textPath href="#outerPath" textLength="1093" lengthAdjust="spacing">SOFTWARE ARCHITECTURE DESIGN · A.A. 2026–2027 · SOFTWARE ARCHITECTURE DESIGN · A.A. 2026–2027 · </textPath></text></svg></div><div class="motto">ALL AS ONE</div></div></div></section>
+<section class="content slide"><div class="intro"><div class="eyebrow">01 · Completezza Funzionale</div><h1>L’MVP, <em>Oggi</em></h1><p class="subtitle">Aree, evidenze e limiti dichiarati per la versione della review.</p></div><div class="grid"><div class="card" style="--i:1"><span class="num">01</span><h2>Identità e Catalogo</h2><p>Account, accessi e misure. Evidenze: test e demo registrata.</p></div><div class="card" style="--i:2"><span class="num">02</span><h2>Richieste e Appuntamenti</h2><p>Richiesta, graduatoria e calendarizzazione.</p></div><div class="card" style="--i:3"><span class="num">03</span><h2>Valore Aggiunto</h2><p>Disponibilità, comunicazioni e monitoraggio: distinguere il perimetro MVP.</p></div></div><div class="band">Da Verificare: le schede riportano 4/4 aree MVP e 6/6 flussi. Chiarire definizioni e perimetro.</div></section>
+<section class="content slide"><div class="intro"><div class="eyebrow">02 · Architettura</div><h1>Un Sistema, <em>Responsabilità Distinte</em></h1><p class="subtitle">Il percorso dei dati tra applicazione, servizio dedicato e persistenza.</p></div><div class="flow"><div class="node" style="--i:1"><strong>Core PICUS</strong><span>Monolite Modulare Spring<br>Contratti pubblici tra moduli</span></div><div class="edge" style="--i:1"></div><div class="node" style="--i:2"><strong>Monitoring</strong><span>Microservizio dedicato<br>Comunicazione REST</span></div><div class="edge" style="--i:2"></div><div class="node" style="--i:3"><strong>Dati e Deploy</strong><span>PostgreSQL e Flyway<br>Container su Render</span></div></div><div class="band">Diagramma da confrontare con il codice e la configurazione della versione consegnata.</div></section>
+<section class="content slide"><div class="intro"><div class="eyebrow">03 · Decisioni Architetturali</div><h1>Perché <em>Queste Scelte</em></h1><p class="subtitle">I driver diventano decisioni verificabili.</p></div><div class="grid"><div class="card" style="--i:1"><span class="num">ADR 0.01</span><h2>Monolite Modulare</h2><p>Responsabilità separate e confini verificati con ArchUnit.</p></div><div class="card" style="--i:2"><span class="num">ADR 0.08</span><h2>Microservizio Monitoring</h2><p>Evoluzione indipendente e isolamento dei guasti.</p></div><div class="card" style="--i:3"><span class="num">ADR 3.01</span><h2>Privacy Delle Pratiche</h2><p>Codici opachi e tutela dei beneficiari.</p></div></div></section>
+<section class="content slide"><div class="intro"><div class="eyebrow">04 · Scenari Di Qualità</div><h1>Dagli Obiettivi <em>Ai Risultati</em></h1><p class="subtitle">Valori dichiarati dal gruppo: confrontare ogni risultato con la relativa evidenza.</p></div><div class="grid"><div class="card" style="--i:1"><span class="num">QS-01 / QS-02</span><h2>Sicurezza e Privacy</h2><p>Accessi, input e schema dati verificati secondo le schede del team.</p></div><div class="card" style="--i:2"><span class="num">QS-04 · PRESTAZIONI</span><div class="stat">322 ms</div><p>p95 dichiarato · 30 utenti concorrenti.</p></div><div class="card" style="--i:3"><span class="num">QS-05 · DISPONIBILITÀ</span><h2 class="status">Non raggiunta</h2><p>Un solo nodo; replica indicata come limite aperto.</p></div></div><div class="band">QS-03: cinque persone entro tre minuti. QS-06: modificabilità da confrontare con la prova documentata.</div></section>
+<section class="content slide"><div class="intro"><div class="eyebrow">05 · Quality assurance</div><h1>La Qualità <em>Si Verifica</em></h1><p class="subtitle">Risultati dichiarati nelle schede GR02, da associare ai report della versione.</p></div><div class="grid"><div class="card" style="--i:1"><span class="num">CORE · TEST</span><div class="stat">516/516</div><p>Test indicati come superati in locale.</p></div><div class="card" style="--i:2"><span class="num">MONITORING · TEST</span><div class="stat">33/33</div><p>Test indicati come superati in locale.</p></div><div class="card" style="--i:3"><span class="num">COPERTURA DI RIGA</span><h2>81,7% / 74,2%</h2><p>Core / monitoring. Soglia non definita.</p></div></div><div class="band">Nessun test automatico end-to-end da browser dichiarato. CI indicata come ferma: verificare lo stato attuale.</div></section>
+<section class="content slide"><div class="intro"><div class="eyebrow">06 · Lavoro Su GitHub</div><h1>Il Lavoro <em>Tracciato</em></h1><p class="subtitle">Finestra dichiarata: 1–12 dicembre. I conteggi descrivono il processo, non le persone.</p></div><div class="grid"><div class="card" style="--i:1"><span class="num">PIANIFICAZIONE</span><div class="stat">5/6</div><p>Issue pianificate concluse.</p></div><div class="card" style="--i:2"><span class="num">CODE REVIEW</span><div class="stat">7/42</div><p>PR integrate con review di un altro membro nella finestra.</p></div><div class="card" style="--i:3"><span class="num">UN ESEMPIO</span><h2>Issue → PR → Test</h2><p>Concorrenza rendicontazioni: issue 137, PR 178 e test di integrazione.</p></div></div></section>
+<section class="content slide next-slide"><div class="intro next-intro"><div class="eyebrow">07 · Verso L’Orale</div><h1>Next <em>Steps</em></h1><p class="subtitle">Dalla versione della review alla consegna del 21 dicembre.</p></div><div class="next-path" aria-label="Le tre tappe verso la consegna"><div class="next-track" aria-hidden="true"><span></span></div><article class="next-step" style="--i:1"><div class="next-point"><span>01</span></div><div class="next-copy"><small>ALLINEARE</small><h2>Una Versione<br>Condivisa</h2><p>Verificare che slide, survey e demo si riferiscano allo stesso commit.</p></div></article><article class="next-step" style="--i:2"><div class="next-point"><span>02</span></div><div class="next-copy"><small>CONDIVIDERE</small><h2>Le Evidenze<br>Accessibili</h2><p>Collegare la demo registrata e controllare l’accesso ai materiali.</p></div></article><article class="next-step" style="--i:3"><div class="next-point"><span>03</span></div><div class="next-copy"><small>CONSEGNARE</small><h2>Pronti Per<br>Il 21 Dicembre</h2><p>Confermare il tag d’esame e presentare i limiti ancora aperti.</p></div></article></div><div class="next-end"><span>ARCHITECTURE SQUAD</span><strong>ALL AS ONE</strong></div></section>
+<footer class="foot"><span>ARCHITECTURE SQUAD · GRUPPO 02</span><div class="controls"><button id="prev">← Indietro</button><button id="next">Avanti →</button><button id="full">Schermo Intero</button><span class="page" id="page">01 / 08</span></div></footer></div><script>const slides=[...document.querySelectorAll('.slide')];let current=0;function show(n){current=Math.max(0,Math.min(slides.length-1,n));slides.forEach((s,i)=>s.classList.toggle('active',i===current));document.querySelector('#page').textContent=String(current+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');document.querySelector('#prev').disabled=current===0;document.querySelector('#next').disabled=current===slides.length-1}document.querySelector('#prev').onclick=()=>show(current-1);document.querySelector('#next').onclick=()=>show(current+1);document.querySelector('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='PageDown')show(current+1);if(e.key==='ArrowLeft'||e.key==='PageUp')show(current-1)});show(0)</script></body></html>
+<style>
+.cover .squad-center { width:265px; }
+.cover .outer-seal { width:340px; height:340px; }
+@media (max-width:750px) { .cover .squad-center { width:160px; }.cover .outer-seal { width:205px; height:205px; } }
+</style>
+
+<style>
+.cover .seal-background { position:absolute; z-index:1; width:290px; height:290px; border-radius:50%; overflow:hidden; background:radial-gradient(ellipse at 30% 25%,#fff 0%,#f8f3ff 31%,#ece2ff 66%,#ded0f7 100%); box-shadow:inset 0 1px 5px #fff,inset 0 -12px 25px #a884d91f,0 13px 36px #6942af18; }
+.cover .seal-background::before { content:''; position:absolute; inset:-45%; background:linear-gradient(115deg,transparent 30%,#ffffffb5 44%,#d1bafa45 51%,transparent 62%); filter:blur(8px); animation:seal-light 8s ease-in-out infinite alternate; }
+.cover .squad-center { filter:drop-shadow(0 1px 1px #fff); }
+@keyframes seal-light { from { transform:translateX(-22%) rotate(-12deg); } to { transform:translateX(22%) rotate(9deg); } }
+@media (max-width:750px) { .cover .seal-background { width:175px; height:175px; } }
+@media (prefers-reduced-motion:reduce) { .cover .seal-background::before { animation:none; } }
+</style>
+<style>
+.cover .outer-seal { width:320px; height:320px; }
+.cover .seal-background { width:275px; height:275px; }
+@media (max-width:750px) { .cover .outer-seal { width:195px; height:195px; }.cover .seal-background { width:165px; height:165px; } }
+</style>
