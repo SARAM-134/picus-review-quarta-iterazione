@@ -1,0 +1,39 @@
+#review-picus .stage[data-slide="8"]{isolation:isolate;background:radial-gradient(ellipse at 78% 50%,#d1b3ff,transparent 46%),radial-gradient(ellipse at 40% 120%,#e0dbff,transparent 52%),#fcfaff}
+.finale8 canvas,.finale8:before{position:absolute;pointer-events:none;inset:50% auto auto 50%;width:100vw;height:120vh;transform:translate(-50%,-50%)}
+#review-picus .finale8:before{content:"";display:block;background:radial-gradient(ellipse at 50% 49%,#7833ca 0%,#391372 36%,#140934 75%);opacity:0;transition:opacity 1.1s;z-index:0}
+#review-picus .finale8.signed:before{opacity:1}
+#review-picus .finale8:after{display:none}
+.finale8 canvas{z-index:1}
+.fplan,.fsign{position:relative;z-index:2}
+.fplan{width:60%;color:#251642;transition:opacity .55s,transform .8s,filter .6s}
+.fdate{font-size:clamp(12px,1.1vw,18px);font-weight:800;letter-spacing:.13em;color:#7340ca}
+.ftitle{font-size:min(4.65vw,8vh);font-weight:900;letter-spacing:-.055em;line-height:1.16;margin:.14em 0}
+.ftitle em{color:#7a36e9;font-style:normal}
+.fdata{display:flex;gap:2vw;align-items:baseline;font-size:min(1.3vw,2.1vh);font-weight:650;color:#513775}
+.fdata b{font-size:1.7em;letter-spacing:-.05em;color:#50209d}
+.fsteps{margin-top:4vh;display:grid;gap:2.4vh}
+.fsteps>div{font-size:clamp(14px,min(1.33vw,2.15vh),23px);line-height:1.32;color:#503b6b;max-width:48ch;position:relative;padding-left:1.7em}
+.fsteps>div:before{content:'';position:absolute;left:0;top:.62em;width:.6em;height:.6em;border-radius:100%;background:#763be0;box-shadow:0 0 0 .32em #9c64ff21,0 0 16px #9553ff91}
+.fsteps strong{display:block;color:#331e56;font-size:1.38em;letter-spacing:-.03em}
+.fsteps>div:nth-child(2){margin-left:3vw;--t:1s}
+.fsteps>div:first-child{--t:.48s}
+.fsteps>div:last-child{--t:1.52s}
+.finale8 .fsign{position:absolute;left:78%;top:50%;transform:translate(-50%,-50%);transition:left 1.25s cubic-bezier(.68,0,.2,1)}
+.finale8 .legacy-mark .emblem-frame{width:min(33vw,53vh)}
+.fword{position:absolute;width:100%;text-align:center;white-space:nowrap;letter-spacing:.19em;padding-left:.19em;font-size:min(3.4vw,5.4vh);font-weight:900;color:white;opacity:0;transform:translateY(25px);transition:opacity .5s,transform .5s}
+.signed .fplan{opacity:0;transform:translateX(-15%);filter:blur(14px)}
+.finale8.signed .fsign{left:50%}
+.signed .fword{opacity:1;transform:translateY(0);transition-delay:1s;background:linear-gradient(110deg,#ddcaff 30%,white 48%,#c88cff 53%,white 62%);background-size:300% 100%;background-clip:text;color:transparent}
+.signed .legacy-mark .orbit{border-color:#e3c9ff80}
+.stage[data-slide="8"]:has(.signed) :is(.top,.foot){opacity:0;transition:opacity .6s;z-index:4}
+.stage[data-slide="8"]:has(.signed) .foot:is(:hover,:focus-within){opacity:1;background:#faf6ff;border-radius:20px;padding-inline:12px}
+@media(prefers-reduced-motion:no-preference){
+.active .fsteps>div,.active .fdata,.active .ftitle{animation:fIn .75s var(--t,.1s) both}
+.signed .fword{animation:fLight 3s 1s both}
+}
+@keyframes fIn{from{opacity:0;transform:translate(-15px,12px);filter:blur(6px)}}
+@keyframes fLight{from{background-position:100%}to{background-position:0}}
+@media(max-width:750px){
+.fplan{width:100%}.ftitle{font-size:7vw}.fdata{font-size:2.6vw}.fsteps{gap:1.5vh;margin-top:2vh}.fsteps>div{font-size:14px}.finale8:not(.signed) .fsign{opacity:0}.finale8.signed .legacy-mark .emblem-frame{width:min(76vw,50vh)}.fword{font-size:7vw}
+}
+@media(prefers-reduced-motion:reduce){.finale8 *,.finale8:before{transition:none!important}}

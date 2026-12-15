@@ -1,0 +1,57 @@
+.qa6 .qscene{position:relative;text-align:center;height:min(67vh,680px);color:#2c1655;font-weight:700;background:radial-gradient(ellipse,#c3a2ff40,transparent 69%)}
+.qtitle{font-size:clamp(25px,3vw,54px);letter-spacing:-.05em}
+.qtitle em{color:#763acf;font-family:Georgia,serif}
+.qtotal,.qside,.sparks{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap}
+.qtotal{font-size:clamp(15px,1.8vw,32px);letter-spacing:-.035em}
+.qtotal b{display:block;font-size:min(15vw,24vh);letter-spacing:-.075em;line-height:1.04;padding-right:.07em;background:linear-gradient(125deg,#39118e,#9543fe 65%,#c97dec);background-clip:text;color:transparent}
+.qside{top:55%;font-size:clamp(13px,1.2vw,21px)}
+.side0{left:18%;--origin:70%}.side1{left:82%;--origin:-70%}
+.qdial{position:relative;width:min(25vw,38vh,370px);aspect-ratio:1;display:flex;flex-direction:column;justify-content:center;align-items:center;color:#654689;font-size:clamp(10px,1.1vw,20px)}
+.qdial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);fill:none;stroke-width:9;stroke-linecap:round;filter:drop-shadow(0 5px 9px #7038be30)}
+.qdial strong{color:#351564;font-size:min(4.5vw,7vh);letter-spacing:-.06em}
+.qname{font-size:clamp(19px,2.2vw,40px);letter-spacing:-.045em;margin:.2em 0}
+.qscore{color:#694498}
+.sparks i{position:absolute;width:6px;height:6px;background:#a564ff;border-radius:100%;box-shadow:0 0 10px #984dff;opacity:0}
+@media(prefers-reduced-motion:no-preference){
+.active .sparks i{animation:qGather 1.3s var(--d) ease-in both}
+.active .qtotal{animation:qLift 1.15s 1.85s cubic-bezier(.22,1,.36,1) both}
+.active .qside{animation:qSplit 1.35s 2s cubic-bezier(.2,.8,.2,1) both}
+.active .qdial circle:last-child{animation:qDraw 2s 3.15s ease-in-out both,qGlow 3s 5.2s ease-in-out infinite alternate}
+}
+@keyframes qGather{0%{translate:var(--x) var(--y);opacity:0}25%{opacity:.9}100%{translate:0 0;opacity:0}}
+@keyframes qLift{from{transform:translate(-50%,-50%)}to{transform:translate(-50%,-63%) scale(.78)}}
+@keyframes qSplit{from{opacity:0;translate:var(--origin) 15%;scale:.55}to{opacity:1;translate:0 0;scale:1}}
+@keyframes qDraw{from{stroke-dashoffset:var(--length)}to{stroke-dashoffset:0}}
+@keyframes qGlow{to{filter:drop-shadow(0 0 4px #a454ff99)}}
+@media(max-width:750px){.qa6 .qscene{height:65vh}.qa6 .qtotal{top:28%}.qa6 .qside{top:70%}.side0{left:25%}.side1{left:75%}.qdial{width:39vw}.qdial strong{font-size:7vw}}
+.side0{--length:81.7}.side1{--length:74.2}
+.qa6 .qscene{height:min(50vh,580px);flex:none}
+.qa6 .qtitle{position:relative;z-index:2;font:800 clamp(32px,min(5vw,7.6vh),90px)/1.08 Inter,Arial,sans-serif;letter-spacing:-.055em;color:#251449}
+.qa6 .qtitle em{font-weight:500;letter-spacing:-.055em}
+.qa6 .qside{top:59%}
+.qa6 .qtotal,.qa6 .sparks{top:62%}
+.qa6 .qdial{width:min(21vw,29vh,320px)}
+.qa6 .qdial strong{font-size:min(4vw,5.6vh)}
+.qa6 .qname{font-size:min(2vw,3vh);margin:0 0 .1em}
+.qa6 .qtotal b{font-size:min(15vw,20vh)}
+.qcases{position:relative;z-index:3;text-align:center;margin-top:1.6vh}
+.qchoices{display:flex;justify-content:center;gap:2.6vw;align-items:baseline}
+.qchoices button{appearance:none;cursor:pointer;background:none;border:0;padding:.4em 0;color:#594b71;font:650 clamp(13px,1.22vw,22px)/1.3 Inter,Arial,sans-serif;transition:color .25s,transform .25s}
+.qchoices strong{font-size:1.48em;letter-spacing:-.05em;vertical-align:-.05em}
+.qchoices button:is([aria-pressed=true],:hover,:focus-visible){color:#6b25cf;transform:translateY(-3px)}
+.qchoices button[aria-pressed=true] strong{background:radial-gradient(ellipse,#d8bbff90,transparent 72%)}
+.qexample{margin:.5em auto 0;max-width:70ch;min-height:2.7em;font:500 clamp(15px,min(1.55vw,2.4vh),26px)/1.35 Inter,Arial,sans-serif;color:#35224e;text-wrap:balance}
+@media(prefers-reduced-motion:no-preference){
+.qa6.active .qcases{animation:qCases .7s 3.6s both}
+@keyframes qCases{from{opacity:0;filter:blur(5px);translate:0 10px}to{opacity:1;filter:none;translate:0 0}}
+}
+@media(max-width:750px){
+.qa6 .qtitle{font-size:clamp(23px,5vw,34px)}
+.qa6 .qtotal,.qa6 .sparks{top:30%}
+.qa6 .qside{top:71%}
+.qa6 .qdial{width:min(38vw,21vh)}
+.qa6 .qdial strong{font-size:6vw}
+.qa6 .qname{font-size:17px}
+.qchoices{flex-wrap:wrap;gap:0 4vw}
+.qexample{font-size:14px}
+}
