@@ -24,7 +24,7 @@
 @keyframes qDraw{from{stroke-dashoffset:var(--length)}to{stroke-dashoffset:0}}
 @keyframes qGlow{to{filter:drop-shadow(0 0 4px #a454ff99)}}
 @media(max-width:750px){.qa6 .qscene{height:65vh}.qa6 .qtotal{top:28%}.qa6 .qside{top:70%}.side0{left:25%}.side1{left:75%}.qdial{width:39vw}.qdial strong{font-size:7vw}}
-.side0{--length:81.7}.side1{--length:74.2}
+.side0{--length:82.6}.side1{--length:73.7}
 .qa6 .qscene{height:min(50vh,580px);flex:none}
 .qa6 .qtitle{position:relative;z-index:2;font:800 clamp(32px,min(5vw,7.6vh),90px)/1.08 Inter,Arial,sans-serif;letter-spacing:-.055em;color:#251449}
 .qa6 .qtitle em{font-weight:500;letter-spacing:-.055em}
@@ -55,3 +55,5 @@
 .qchoices{flex-wrap:wrap;gap:0 4vw}
 .qexample{font-size:14px}
 }
+.qa6 .qtotal small{display:block;font-size:.57em;letter-spacing:0;margin-top:.4em;font-weight:600;color:#58388b}
+@media(max-width:750px){.qa6 .qtotal small{font-size:10px}}

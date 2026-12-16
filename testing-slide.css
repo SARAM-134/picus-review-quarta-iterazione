@@ -49,3 +49,4 @@
 .fault-results b{display:block;color:#7037cd;font-size:clamp(25px,2.7vw,52px);line-height:1.15;letter-spacing:-.04em}
 .fault-results div+div b{color:#934275}
 @media(prefers-reduced-motion:no-preference){.active .fault-results div{animation:testing-enter .6s 1.6s both}.active .fault-results div+div{animation-delay:2s}}
+.qs-extra{margin-top:3vh;color:#58388b;font-size:clamp(13px,1.15vw,20px);line-height:1.55;font-weight:600}

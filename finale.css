@@ -15,7 +15,7 @@
 .fsteps>div{font-size:clamp(14px,min(1.33vw,2.15vh),23px);line-height:1.32;color:#503b6b;max-width:48ch;position:relative;padding-left:1.7em}
 .fsteps>div:before{content:'';position:absolute;left:0;top:.62em;width:.6em;height:.6em;border-radius:100%;background:#763be0;box-shadow:0 0 0 .32em #9c64ff21,0 0 16px #9553ff91}
 .fsteps strong{display:block;color:#331e56;font-size:1.38em;letter-spacing:-.03em}
-.fsteps>div:nth-child(2){margin-left:3vw;--t:1s}
+.fsteps>div:nth-child(2){--t:1s}
 .fsteps>div:first-child{--t:.48s}
 .fsteps>div:last-child{--t:1.52s}
 .finale8 .fsign{position:absolute;left:78%;top:50%;transform:translate(-50%,-50%);transition:left 1.25s cubic-bezier(.68,0,.2,1)}

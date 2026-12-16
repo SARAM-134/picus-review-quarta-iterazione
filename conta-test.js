@@ -12,7 +12,7 @@ window.animateTests=index=>{
  const start=performance.now();
  function count(now){
  const t=reduce.matches?1:Math.min(1,(now-start)/1780);
- number.textContent=Math.round(549*(1-(1-t)**2));
+ number.textContent=Math.round(734*(1-(1-t)**2));
  if(t<1)frame=requestAnimationFrame(count);
  }
  count(start);
