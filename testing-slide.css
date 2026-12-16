@@ -45,3 +45,7 @@
 /* Etichetta dello scenario su una riga dedicata sotto il valore. */
 .testing-focus .performance-value { display:flex; width:max-content; max-width:100%; margin-bottom:10px; }
 .testing-item > div:last-child > span:not(.performance-number) { display:block; line-height:1.4; }
+.fault-results{display:flex;gap:2vw;margin:1.2vh 0 1.7vh;color:#483465;font-size:clamp(12px,1vw,18px);font-weight:600}
+.fault-results b{display:block;color:#7037cd;font-size:clamp(25px,2.7vw,52px);line-height:1.15;letter-spacing:-.04em}
+.fault-results div+div b{color:#934275}
+@media(prefers-reduced-motion:no-preference){.active .fault-results div{animation:testing-enter .6s 1.6s both}.active .fault-results div+div{animation-delay:2s}}

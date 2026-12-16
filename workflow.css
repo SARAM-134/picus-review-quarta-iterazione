@@ -34,3 +34,8 @@
 @media(max-width:750px){
 .wftitle{font-size:clamp(25px,6vw,40px)}.wfstats{flex-wrap:wrap;gap:5px 16px}.wfgraph{grid-template-columns:30% 40% 30%;font-size:12px}.wfcase{flex-direction:column;gap:10px;margin-top:2vh}.wfcase span{width:100%}.wfcase a{font-size:1.1em;margin:0}.wfcase span+span:before{display:none}.wfmeasure strong{font-size:11vw}.wfrules{letter-spacing:0}
 }
+.workflow7 .wfmeasure strong{font-size:min(7vw,12vh);word-spacing:-.13em}
+.workflow7 .wfmeasure strong small{font-size:.52em;letter-spacing:-.03em}
+.workflow7 .wfcase{margin-top:3vh}
+.workflow7 .wfreview{margin-top:3vh;font-size:.81em;color:#543182}
+@media(prefers-reduced-motion:no-preference){.workflow7.active .wfreview{animation:wfShow .6s 5.4s both}}
