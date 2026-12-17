@@ -17,7 +17,7 @@ window.animateTests=index=>{
  }
  count(start);
 };
-if(location.hash==='#slide-6')show(5);
+
 })();
 (()=>{
  const choices=document.querySelectorAll('.qa6 .qchoices button');

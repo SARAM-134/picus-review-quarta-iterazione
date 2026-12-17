@@ -7,7 +7,7 @@ function resize(){
  canvas.width=w*d;canvas.height=h*d;ctx.setTransform(d,0,0,d,0,0);
 }
 function draw(now){
- if(current!==7)return;
+ if(!slide.classList.contains("active"))return;
  const t=reduce.matches?0:(now-start)/1000;
  const u=closing==null?0:reduce.matches?1:Math.min(1,(now-closing)/1350);
  const m=u*u*(3-2*u),x=w/2+slide.clientWidth*.28*(1-m),y=h/2;
@@ -36,13 +36,14 @@ function draw(now){
 }
 window.resetClosing=()=>{
  cancelAnimationFrame(frame);closing=null;slide.classList.remove('signed');next.disabled=false;
- if(current===7){resize();start=performance.now();draw(start);}
+ if(slide.classList.contains("active")){resize();start=performance.now();draw(start);}
 };
 window.closeReview=()=>{
  if(closing!=null)return;
- closing=performance.now();slide.classList.add('signed');next.disabled=true;
- if(reduce.matches||w<751){cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);}
+ closing=performance.now();
+ slide.classList.add('signed');next.disabled=true;
+ cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);
 };
-addEventListener('resize',()=>{if(current===7){resize();cancelAnimationFrame(frame);frame=requestAnimationFrame(draw)}});
-if(location.hash==='#slide-8')show(7);
+addEventListener('resize',()=>{if(slide.classList.contains("active")){resize();cancelAnimationFrame(frame);frame=requestAnimationFrame(draw)}});
+const target=location.hash.match(/^#slide-([1-8])$/);if(target)show(Number(target[1])-1);
 })();
