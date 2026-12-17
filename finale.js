@@ -45,5 +45,5 @@ window.closeReview=()=>{
  cancelAnimationFrame(frame);frame=requestAnimationFrame(draw);
 };
 addEventListener('resize',()=>{if(slide.classList.contains("active")){resize();cancelAnimationFrame(frame);frame=requestAnimationFrame(draw)}});
-const target=location.hash.match(/^#slide-([1-9])$/);if(target)show(Number(target[1])-1);
+const target=location.hash.match(/^#slide-([1-9]|10)$/);if(target)show(Number(target[1])-1);
 })();
