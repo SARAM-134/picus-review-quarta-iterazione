@@ -12,7 +12,7 @@
 
     slide.classList.remove('feature-ready');
     timers.push(setTimeout(()=>{if(current===1)slide.classList.add('feature-ready');},400));
-    [2500,7500,12500].forEach(delay=>timers.push(setTimeout(()=>{
+    [2500,3050,3600].forEach(delay=>timers.push(setTimeout(()=>{
       if(current===1&&featureStep<items.length) advance();
     },delay)));
   };
